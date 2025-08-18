@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio | Abdul Akram</title>
+    <!-- <link rel="stylesheet" href="app.css" /> -->
+    <link rel="stylesheet" href="tema2.css" />
+  </head>
+  <body>
+
+    <header class="header">
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+      <navbar class="nav-logo">
+        <img src="AIM-brand.png" alt="logo-brand" class="logo-brand" />
+      </navbar>
+      <nav class="navigasi">
+        <ul class="menu">
+          <li class="menu-list"><a href="#">Home</a></li>
+          <li class="menu-list"><a href="#">About</a></li>
+          <li class="menu-list"><a href="#">Project</a></li>
+          <li class="menu-list"><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="container row">
+        <div class="col">
+          <h1>DESIGN PORTOFOLIO</h1>
+          <small><strong>2020</strong> - <em>NOW</em></small>
+          <p>
+            Saya adalah seorang desainer dan pengembang web yang berfokus pada menciptakan pengalaman digital yang intuitif dan estetis. Dengan latar belakang di bidang Sistem Informasi dan pengembangan front-end, saya telah mengerjakan
+            berbagai proyek mulai dari website bisnis kecil hingga aplikasi web interaktif. Portofolio ini menampilkan karya-karya terbaik saya yang mencerminkan kreativitas, ketelitian, dan komitmen terhadap kualitas.
+          </p>
+        </div>
+        <div class="col">
+          <img src="PicsArt_06-14-01.27.40.png" alt="logo-brand" class="goyang" />
+        </div>
+      </section>
+
+      <section class="layout">
+        <div class="sidebar container">
+          <img src="20220214_153250.png" alt="image-black-me" class="cover-image" />
+        </div>
+
+        <div class="body">
+          <div class="wm-atas">
+            <h1>ABDUL AKRAM</h1>
+            <h6>GRAPHIC DESIGN | FRONT-END | PHOTOGRAPHY</h6>
+          </div>
+          <div class="short-desc">
+            <!-- <p>
+              Saya seorang desainer grafis dan digital creator yang dimulai sejak 2019 dan memiliki semangat tinggi untuk terus bisa berkembang. Sebagai seniman pemula, saya sudah banyak belajar, terkait dunia digital kreator dan desain
+              grafis agar mencapai ke tahap profesional
+            </p> -->
+            <span>Software Skills</span>
+            <h4>CorelDraw ◀</h4>
+            <h4>Photoshop ◀</h4>
+          </div>
+          <div class="judul">
+            <p>DESIGN PORTOFOLIO</p>
+            <h6>2002 - <span id="tahun"></span></h6>
+            <script>
+              // Ambil tanggal sekarang
+              const sekarang = new Date();
+
+              // Format tanggal (contoh: Senin, 18 Agustus 2025)
+              // const options = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+              // const tanggalFormat = sekarang.toLocaleDateString("id-ID", options);
+              // Tampilkan ke dalam elemen HTML
+              // document.getElementById("dinihari").textContent = tanggalFormat;
+
+              // Ambil hanya tahunnya
+              const tahun = sekarang.getFullYear();
+              // Tampilkan ke HTML
+              document.getElementById("tahun").textContent = tahun;
+            </script>
+          </div>
+        </div>
+      </section>
+
+      <section id="komunitas">
+        <div class="container">
+          <h2 class="header-title">Community</h2>
+        </div>
+        <div class="container team">
+          <img src="Logo RISTI .png" class="logo-team" alt="Logo" />
+          <img src="ksl-logo.png" class="logo-team" alt="Logo" />
+          <img src="kd-logo.png" class="logo-team" alt="Logo" />
+      </section>
+
+      <!-- section. -->
+      <!-- Akhir Main -->
+    </main>
+
+    <footer class="footer">
+      <div class="bio">
+        <h2 class="header-title">Biography</h2>
+        <p>Program Pertukaran Mahasiswa</p>
+        <q>Batch 2</q>
+        <h3>Institut Teknologi Nasional Bandung</h3>
+        <br>
+        <p>Sistem Informasi</p>
+        <q>Informatika</q>
+        <h3>Universitas Negeri Gorontalo</h3>
+        <br>
+      </div>
+      <div class="empty"></div>
+      <div class="sosmed">
+        <h2 class="header-title">Social Media</h2>
+        <ul>
+          <li>Facebook</li>
+          <li>Instagram</li>
+          <li>LinkedIn</li>
+          <li>Github</li>
+        </ul>
+      </div>
+      <h4 class="header-title">Copyright @2025 | aqrmlhdytllh </h4>
+      <h1 class="border"></h1>
+      <h1 class="border"></h1>
+    </footer>
+  </body>
+</html>

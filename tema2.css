@@ -1,0 +1,387 @@
+/* ========== RESET & FONT ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url(Quicksand_Book.otf);
+}
+
+/* ========== GLOBAL ========== */
+body {
+  width: 100%;
+  /* margin: 20px auto; */
+  font-family: "Quicksand", sans-serif;
+  font-size: 25px;
+  display: grid;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+h6 {
+  letter-spacing: 5px;
+}
+
+/* ========== HEADER ========== */
+.header {
+  grid-area: header;
+  display: grid;
+  font-size: 20px;
+  grid-auto-flow: column;
+  align-content: center;
+  justify-content: space-evenly;
+  padding: 16px;
+  gap: 16px;
+  background-color: black;
+}
+
+.nav-logo {
+  text-align: center;
+}
+
+.navigasi {
+  justify-self: end;
+}
+
+.menu {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: center;
+  gap: 2em 1em;
+}
+
+li.menu-list {
+  list-style: none;
+}
+
+.menu-list a {
+  padding: 5px 1em;
+  border-radius: 100px;
+  color: white;
+  text-decoration: none;
+}
+
+.menu-list a:hover {
+  letter-spacing: 2px;
+  border-bottom: 2px solid white;
+}
+
+.logo-brand {
+  height: 30px;
+}
+
+/* ========== MAIN ========== */
+.main {
+  grid-area: main;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 5fr 1fr;
+  justify-content: center;
+  align-items: center;
+  padding: 5em;
+  gap: 10px;
+}
+
+.col {
+  padding: 1em;
+}
+.col > p {
+  padding-top: 20px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  background-color: black;
+  color: white;
+  gap: 8px;
+}
+
+.goyang {
+  width: 300px;
+  border-radius: 50%;
+}
+
+.cover-image {
+  width: 100%;
+  background-image: url("20220214_153250.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.sidebar {
+  align-self: center;
+  /* margin-left: 5rem; */
+}
+.wm-atas h1 {
+  padding-bottom: 10px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: space-between;
+  text-align: right;
+  padding: 5rem;
+}
+
+.header-title {
+  text-align: center;
+  padding: 0.5em;
+  /* border-bottom: 3px solid black; */
+}
+#komunitas {
+  display: grid;
+  grid-template-rows: 1fr 2fr;
+  gap: 10px;
+  padding: 2em;
+}
+
+.team {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 1fr);
+  gap: 15px;
+
+  grid-auto-flow: column;
+  justify-content: space-evenly;
+  padding: 5px;
+}
+
+.bulat {
+  width: 200px;
+  /* display: grid; */
+  /* padding: 5px; */
+  border-radius: 50%;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.logo-team {
+  width: 200px;
+  filter: contrast(-20%);
+  filter: grayscale(100%);
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  grid-area: footer;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0.8rem;
+  background-color: black;
+  color: white;
+  justify-content: space-evenly;
+  /* align-items: center; */
+  font-size: 15px;
+}
+
+.border {
+  border-bottom: 3px solid white;
+}
+
+.bio {
+  padding: 2rem;
+  text-align: left;
+}
+.sosmed {
+  padding: 1em 2em;
+  justify-self: end;
+  text-align: right;
+}
+
+.sosmed li {
+  list-style: none;
+  padding: 0.4em;
+}
+
+footer > h4 {
+  justify-self: center;
+}
+
+/* ========== HAMBURGER MENU ========== */
+
+/* Sembunyikan checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Ikon hamburger */
+.menu-icon {
+  font-size: 2em;
+  cursor: pointer;
+  color: white;
+  display: none;
+}
+
+/* ========== RESPONSIVE BREAKPOINTS ========== */
+/* Tablet: ≤1000px */
+@media screen and (max-width: 1440px) {
+  body {
+    font-size: 18px;
+  }
+  .header {
+    font-size: 15px;
+    width: 100%;
+  }
+  .row {
+    grid-template-columns: 1fr;
+    padding: 3em;
+  }
+
+  .short-desc,
+  .goyang, .border {
+    display: none;
+  }
+  .cover-image {
+    width: 200px;
+  }
+
+  header,
+  .menu {
+    margin: 0 auto;
+    justify-content: space-evenly;
+  }
+  .team {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    justify-content: center;
+    gap: 1em;
+    padding: 1em;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    text-align: center;
+    gap: 1em;
+  }
+
+  .bio, .sosmed {
+    padding: 1em;
+    text-align: center;
+    justify-self: center;
+  }
+
+  .sosmed ul {
+    padding: 0;
+  }
+
+  .header-title {
+    text-align: center;
+  }
+
+  .footer h4 {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile: ≤768px */
+/* Responsive: tampilkan hamburger di mobile */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .header {
+    grid-auto-flow: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .row > .col {
+    text-align: justify;
+  }
+
+  .logo-brand {
+    display: block;
+  }
+
+  .menu-icon {
+    position: absolute;
+    top: 0.4em;
+    left: 1em;
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    border-radius: 8px;
+  }
+
+  #menu-toggle:checked ~ .navigasi .menu {
+    display: flex;
+  }
+
+  .menu-list a {
+    padding: 0.5em 1em;
+    display: block;
+    text-align: center;
+  }
+
+  .menu-list a:hover {
+    padding: 0;
+    border-radius: 0;
+    border-bottom: 0;
+    letter-spacing: 5px;
+  }
+
+  .goyang, .empty, .border {
+    display: none;
+  }
+
+  .layout, .team {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    text-align: center;
+  }
+
+  .body {
+    text-align: center;
+    padding: 2em;
+  }
+  .team {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1em;
+    padding: 1em;
+  }
+
+  .logo-team {
+    width: 150px;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    text-align: center;
+    gap: 1em;
+  }
+
+  .bio, .sosmed {
+    padding: 1em;
+    text-align: center;
+  }
+
+  .sosmed ul {
+    padding: 0;
+  }
+
+  .footer h4 {
+    grid-column: 1 / -1;
+  }
+
+}
