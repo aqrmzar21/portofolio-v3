@@ -163,7 +163,8 @@ li.menu-list {
 }
 
 .logo-team {
-  width: 200px;
+  width: 400px;
+  padding: 2em;
   filter: contrast(-20%);
   filter: grayscale(100%);
 }
@@ -222,6 +223,15 @@ footer > h4 {
 }
 
 /* ========== RESPONSIVE BREAKPOINTS ========== */
+@media (max-width: 1990px) {
+  .short-desc {
+    display: none;
+  }
+  .logo-team {
+    width: 200px;
+    padding: 0;
+  }
+}
 /* Tablet: ≤1000px */
 @media screen and (max-width: 1440px) {
   body {
@@ -237,7 +247,8 @@ footer > h4 {
   }
 
   .short-desc,
-  .goyang, .border {
+  .goyang,
+  .border {
     display: none;
   }
   .cover-image {
@@ -263,7 +274,8 @@ footer > h4 {
     gap: 1em;
   }
 
-  .bio, .sosmed {
+  .bio,
+  .sosmed {
     padding: 1em;
     text-align: center;
     justify-self: center;
@@ -333,11 +345,14 @@ footer > h4 {
     letter-spacing: 5px;
   }
 
-  .goyang, .empty, .border {
+  .goyang,
+  .empty,
+  .border {
     display: none;
   }
 
-  .layout, .team {
+  .layout,
+  .team {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     text-align: center;
@@ -364,7 +379,8 @@ footer > h4 {
     gap: 1em;
   }
 
-  .bio, .sosmed {
+  .bio,
+  .sosmed {
     padding: 1em;
     text-align: center;
   }
@@ -376,5 +392,4 @@ footer > h4 {
   .footer h4 {
     grid-column: 1 / -1;
   }
-
 }
