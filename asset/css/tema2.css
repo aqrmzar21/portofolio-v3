@@ -143,10 +143,10 @@ li.menu-list {
   padding: 0.5em;
   /* border-bottom: 3px solid black; */
 }
-#komunitas {
+#komunitas, #skill, #bio {
   display: grid;
   gap: 10px;
-  padding: 2em;
+  padding: 1.2em;
 }
 
 .type {
