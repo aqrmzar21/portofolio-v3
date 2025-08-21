@@ -38,7 +38,7 @@ h6 {
   display: grid;
   font-size: 20px;
   grid-auto-flow: column;
-  align-content: center;
+  align-items: center;
   justify-content: space-evenly;
   padding: 16px;
   gap: 16px;
