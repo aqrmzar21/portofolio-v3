@@ -160,8 +160,9 @@ li.menu-list {
   gap: 20px;
 }
 
-.type > i {
-  width:200px;
+.story li {
+  text-align: center;
+  justify-self: center;
 }
 
 .team {
@@ -206,6 +207,7 @@ li.menu-list {
   grid-auto-flow: column;
 }
 
+.story li,
 .bio li,
 .sosmed li {
   list-style: none;
