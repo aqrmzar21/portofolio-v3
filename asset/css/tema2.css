@@ -223,6 +223,12 @@ li.menu-list {
   padding: 1em;
 }
 
+.copy {
+  padding: 20px;
+  border-top: .1px solid white;
+  margin-top: 2em;
+}
+
 /* ========== HAMBURGER MENU ========== */
 
 /* Sembunyikan checkbox */
