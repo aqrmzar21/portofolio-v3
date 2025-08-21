@@ -188,24 +188,19 @@ li.menu-list {
   border-bottom: 3px solid white;
 }
 
-.bio {
-  padding: 2rem;
-  text-align: left;
-}
-.sosmed {
-  padding: 1em 2em;
-  justify-self: end;
-  text-align: right;
+.col-3 {
+  display: grid;
+  grid-template-columns: repeat(3 1fr);
+  gap: 10px;
+  justify-content: end;
 }
 
-.sosmed li {
+
+.bio li, .sosmed li {
   list-style: none;
   padding: 0.4em;
 }
 
-footer > h4 {
-  justify-self: center;
-}
 
 /* ========== HAMBURGER MENU ========== */
 
