@@ -196,7 +196,8 @@ li.menu-list {
   list-style: none;
   padding: 0.4em;
 }
-.sosmed li {
+.sosmed li a {
+  color: white;
   justify-self: self-end;
 
 }
