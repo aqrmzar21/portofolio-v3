@@ -174,13 +174,8 @@ li.menu-list {
   grid-area: footer;
   width: 100%;
   display: grid;
-  grid-template-rows: 1fr auto;
-  grid-template-columns: repeat(3, 1fr);
-  padding: 0.8rem;
   background-color: black;
   color: white;
-  justify-content: space-evenly;
-  /* align-items: center; */
   font-size: 15px;
 }
 
@@ -190,17 +185,26 @@ li.menu-list {
 
 .col-3 {
   display: grid;
-  grid-template-columns: repeat(3 1fr);
+  /* grid-template-columns: repeat(3, 1fr); */
+  grid-template-columns: 3fr 1fr 1fr;
   gap: 10px;
-  justify-content: end;
+  grid-auto-flow: column;
 }
 
 
-.bio li, .sosmed li {
+.bio li,.sosmed li {
   list-style: none;
   padding: 0.4em;
 }
+.sosmed li {
+  justify-self: self-end;
 
+}
+
+.footer h5 {
+  border-bottom: 2px solid white;
+  padding: 1em;
+}
 
 /* ========== HAMBURGER MENU ========== */
 
@@ -262,28 +266,12 @@ li.menu-list {
     padding: 1em;
   }
 
-  .footer {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    text-align: center;
-    gap: 1em;
+  .sosmed > h5 {
+    justify-self: self-end;
   }
-
-  .bio,
-  .sosmed {
-    padding: 1em;
-    text-align: center;
-    justify-self: center;
+  .sosmed li {
+    text-align: right;
   }
-
-  .sosmed ul {
-    padding: 0;
-  }
-
-  .header-title {
-    text-align: center;
-  }
-
   .footer h4 {
     grid-column: 1 / -1;
   }
@@ -321,6 +309,7 @@ li.menu-list {
     display: none;
     flex-direction: column;
     border-radius: 8px;
+    gap: 15px;
   }
 
   #menu-toggle:checked ~ .navigasi .menu {
@@ -347,7 +336,7 @@ li.menu-list {
   }
 
   .layout,
-  .team {
+  .team, .footer {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
     text-align: center;
@@ -367,21 +356,20 @@ li.menu-list {
     width: 150px;
   }
 
-  .footer {
+  .col-3 {
     grid-template-columns: 1fr;
-    grid-template-rows: auto;
+    grid-auto-flow: row;
     text-align: center;
     gap: 1em;
   }
-
-  .bio,
-  .sosmed {
-    padding: 1em;
-    text-align: center;
+  
+  .sosmed > h5 {
+    justify-self: unset;
   }
 
-  .sosmed ul {
-    padding: 0;
+  .bio,
+  .sosmed li {
+    justify-self: center;
   }
 
   .footer h4 {
