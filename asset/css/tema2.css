@@ -203,7 +203,7 @@ li.menu-list {
   display: grid;
   /* grid-template-columns: repeat(3, 1fr); */
   grid-template-columns: 3fr 1fr 1fr;
-  gap: 10px;
+  gap: 20px;
   grid-auto-flow: column;
 }
 
@@ -227,6 +227,11 @@ li.menu-list {
   padding: 20px;
   border-top: .1px solid white;
   margin-top: 2em;
+}
+
+.link {
+  color: white;
+  text-decoration: none;
 }
 
 /* ========== HAMBURGER MENU ========== */
