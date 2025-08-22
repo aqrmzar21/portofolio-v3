@@ -233,6 +233,19 @@ li.menu-list {
 }
 
 /* ========== HAMBURGER MENU ========== */
+/* Default: hanya ikon hamburger yang terlihat */
+.icon-close {
+  display: none;
+}
+
+/* Saat checkbox aktif: tampilkan ikon close, sembunyikan hamburger */
+#menu-toggle:checked + .menu-icon .icon-open {
+  display: none;
+}
+
+#menu-toggle:checked + .menu-icon .icon-close {
+  display: block;
+}
 
 /* Sembunyikan checkbox */
 #menu-toggle {
