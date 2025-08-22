@@ -282,6 +282,7 @@ li.menu-list {
   .team {
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     justify-items: center;
+    text-align: center;
     gap: 1em;
     padding: 1em;
   }
