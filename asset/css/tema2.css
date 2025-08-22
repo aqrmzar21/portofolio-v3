@@ -59,6 +59,7 @@ h6 {
   grid-auto-flow: column;
   justify-content: center;
   gap: 2em 1em;
+  transition: all 0.3s ease-in-out;
 }
 
 li.menu-list {
@@ -144,7 +145,9 @@ li.menu-list {
   padding: 0.5em;
   /* border-bottom: 3px solid black; */
 }
-#komunitas, #skill, #bio {
+#komunitas,
+#skill,
+#bio {
   display: grid;
   gap: 10px;
   padding: 1.2em;
@@ -198,7 +201,7 @@ li.menu-list {
   grid-template-columns: 3fr 1fr 1fr;
   gap: 20px;
   grid-auto-flow: column;
-  margin-top: .5em;
+  margin-top: 0.5em;
 }
 
 .story li,
@@ -219,7 +222,7 @@ li.menu-list {
 
 .copy {
   padding: 20px;
-  border-top: .1px solid white;
+  border-top: 0.1px solid white;
   margin-top: 2em;
 }
 
@@ -387,7 +390,8 @@ li.menu-list {
     gap: 1em;
   }
 
-  .footer h5, .sosmed > h5 {
+  .footer h5,
+  .sosmed > h5 {
     justify-self: unset;
     border-bottom: 0;
   }
