@@ -170,16 +170,8 @@ li.menu-list {
   justify-self: center;
 }
 
-.bulat {
-  width: 200px;
-  /* display: grid; */
-  /* padding: 5px; */
-  border-radius: 50%;
-  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
-}
-
 .logo-team {
-  width: 400px;
+  width: 300px;
   padding: 2em;
   filter: contrast(-20%);
   filter: grayscale(100%);
@@ -288,8 +280,8 @@ li.menu-list {
     justify-content: space-evenly;
   }
   .team {
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    justify-items: center;
     gap: 1em;
     padding: 1em;
   }
